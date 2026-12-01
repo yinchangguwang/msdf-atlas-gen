@@ -1,6 +1,3 @@
 [submodule "msdfgen"]
 	path = msdfgen
 	url = git@github.com:yinchangguwang/msdfgen.git
-[submodule "artery-font-format"]
-	path = artery-font-format
-	url = https://github.com/Chlumsky/artery-font-format
